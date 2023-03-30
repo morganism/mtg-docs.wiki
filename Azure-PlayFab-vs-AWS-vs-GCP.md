@@ -45,4 +45,4 @@ More powerful the CLI is, the easier it is for you to create and maintain your s
 
 
 
-[Amazon EKS](Azure-PlayFab-vs-AWS-vs-GCP_2)
+[Azure PlayFab vs AWS vs GCP part 2](Azure-PlayFab-vs-AWS-vs-GCP_2)
