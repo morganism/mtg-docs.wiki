@@ -5,3 +5,5 @@
 - [Azure PlayFab vs AWS vs GCP](Azure-PlayFab-vs-AWS-vs-GCP)
 
 - [Azure PlayFab API](Azure-PlayFab-API)
+
+- [References](MS-Reference-Sites#get-more-information-here)
