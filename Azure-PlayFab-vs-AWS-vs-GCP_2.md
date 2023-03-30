@@ -21,7 +21,7 @@ Microsoft created its own platform [PlayFab](https://azure.microsoft.com/en-us/s
 
 Of course all of these tools and features can be built on AWS or GCP but do not underestimate the time and costs needed to develop it on your own and also think about Microsoft's experiences taken from thousands of games running on Xbox platforms. This is definitely not only Microsoft's attempt to get into the Gaming industry but a finely tuned tool set up to work on Xbox and other platforms.
 
-### Conclusion
+### Thoughts
 
 Apart from containerisation, where you can run most of your Game Backend services on Kubernetes you can now also host your Dedicated Servers on the same network or same Kubernetes Clusters as your other services. This gives you more options in pricing and allows for more flexibility to your end solution. Long gone are the times when you had to host your Dedicated Game server by another provider (like [HostGator](https://www.hostgator.com/) or [BlueHost](https://www.bluehost.com/)) or use third party SDK and monitoring for game services like [Photon](https://www.photonengine.com/en-US/Photon), [GameSparks](https://www.gamesparks.com/product/real-time-multiplayer/) solutions or open sourced [Nakama](https://heroiclabs.com/nakama-opensource/). You can opt to build your Game Backend in one place with a fully managed Game SDK from Azure, AWS or implement a fully open-source solution from GCP.
 
