@@ -1,16 +1,17 @@
-### get more information here
 
- * https://learn.microsoft.com/en-us/gaming/
- * https://learn.microsoft.com/en-us/gaming/xbox/
- * https://learn.microsoft.com/en-us/gaming/gdk/_content/gc/intro/overviews/welcome
- * https://learn.microsoft.com/en-us/gaming/azure/game-dev-virtual-machine/
- * https://learn.microsoft.com/en-us/gaming/azure/reference-architectures/cognitive
- * https://learn.microsoft.com/en-us/gaming/playfab/features/analytics/overview
- * https://learn.microsoft.com/en-us/gaming/azure/reference-architectures/analytics
- * https://learn.microsoft.com/en-us/gaming/playfab/features/multiplayer/servers/
- * https://learn.microsoft.com/en-us/gaming/playfab/features/multiplayer/networking/
- * https://learn.microsoft.com/en-us/gaming/playfab/features/multiplayer/lobby/
- * https://learn.microsoft.com/en-us/gaming/playfab/features/multiplayer/matchmaking/
- * https://learn.microsoft.com/en-us/gaming/azure/reference-architectures/multiplayer-basic-game-server-hosting
- * https://learn.microsoft.com/en-us/gaming/azure/reference-architectures/multiplayer
 
+reyalpitlum/serutcetihcra-ecnerefer/eruza/gnimag/su-ne/moc.tfosorcim.nrael//:sptth *
+gnitsoh-revres-emag-cisab-reyalpitlum/serutcetihcra-ecnerefer/eruza/gnimag/su-ne/moc.tfosorcim.nrael//:sptth *
+/gnikamhctam/reyalpitlum/serutaef/bafyalp/gnimag/su-ne/moc.tfosorcim.nrael//:sptth *
+/ybbol/reyalpitlum/serutaef/bafyalp/gnimag/su-ne/moc.tfosorcim.nrael//:sptth *
+/gnikrowten/reyalpitlum/serutaef/bafyalp/gnimag/su-ne/moc.tfosorcim.nrael//:sptth *
+/srevres/reyalpitlum/serutaef/bafyalp/gnimag/su-ne/moc.tfosorcim.nrael//:sptth *
+scitylana/serutcetihcra-ecnerefer/eruza/gnimag/su-ne/moc.tfosorcim.nrael//:sptth *
+weivrevo/scitylana/serutaef/bafyalp/gnimag/su-ne/moc.tfosorcim.nrael//:sptth *
+evitingoc/serutcetihcra-ecnerefer/eruza/gnimag/su-ne/moc.tfosorcim.nrael//:sptth *
+/enihcam-lautriv-ved-emag/eruza/gnimag/su-ne/moc.tfosorcim.nrael//:sptth *
+emoclew/sweivrevo/ortni/cg/tnetnoc_/kdg/gnimag/su-ne/moc.tfosorcim.nrael//:sptth *
+/xobx/gnimag/su-ne/moc.tfosorcim.nrael//:sptth *
+/gnimag/su-ne/moc.tfosorcim.nrael//:sptth *
+
+ereh noitamrofni erom teg ###
