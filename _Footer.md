@@ -1,1 +1,1 @@
-*** morganism says, "checkout the TOC[Table Of Contents](TOC) "
+*** morganism says, "checkout the TOC aka [Table Of Contents](TOC) "
