@@ -1,76 +1,179 @@
 ## PlayFab Operation Groups
-
 <details>
 <summary>Account Management</summary>
+_Provides operations related to managing player accounts._
 
-_Manage player accounts, including login, logout, password reset, and email verification._
-
-* CreateAccount
-* LoginWithEmailAddress
-* AddUsernamePassword
-* LinkAndroidDeviceID
-* UnlinkAndroidDeviceID
-* etc.
+ * LoginWithAndroidDeviceID
+ * LoginWithApple
+ * LoginWithCustomID
+ * LoginWithEmailAddress
+ * LoginWithFacebook
+ * LoginWithFacebookInstantGamesId
+ * LoginWithGameCenter
+ * LoginWithGoogleAccount
+ * LoginWithIOSDeviceID
+ * LoginWithKongregate
+ * LoginWithNintendoSwitchDeviceId
+ * LoginWithOpenIdConnect
+ * LoginWithPlayFab
+ * LoginWithPSN
+ * LoginWithSteam
+ * LoginWithTwitch
+ * LoginWithXbox
 </details>
 <details>
 <summary>Authentication</summary>
+_Provides operations for validating authentication tokens and obtaining new ones._
 
-_Authenticate players and generate tokens for secure communication between the client and server._
-* GetEntityToken
-* LoginWithAndroidDeviceID
-* LoginWithCustomID
-* LoginWithFacebook
-* LoginWithSteam
-* etc.
+ * GetEntityToken
+ * GetPhotonAuthenticationToken
+ * GetPlayFabIDsFromFacebookIDs
+ * GetPlayFabIDsFromFacebookInstantGamesIds
+ * GetPlayFabIDsFromGenericIDs
+ * GetPlayFabIDsFromNintendoSwitchDeviceIds
+ * GetPlayFabIDsFromPSNAccountIDs
+ * GetPlayFabIDsFromSteamIDs
+ * GetPlayFabIDsFromTwitchIDs
+ * GetPlayFabIDsFromXboxLiveIDs
+ * LinkAndroidDeviceID
+ * LinkApple
+ * LinkCustomID
+ * LinkFacebook
+ * LinkFacebookInstantGamesId
+ * LinkGameCenter
+ * LinkGoogleAccount
+ * LinkIOSDeviceID
+ * LinkKongregate
+ * LinkNintendoSwitchDeviceId
+ * LinkOpenIdConnect
+ * LinkPSNAccount
+ * LinkSteamAccount
+ * LinkTwitch
+ * LinkXboxAccount
+ * Logout
+ * RegisterForIOSPushNotification
+ * UnlinkAndroidDeviceID
+ * UnlinkApple
+ * UnlinkCustomID
+ * UnlinkFacebook
+ * UnlinkFacebookInstantGamesId
+ * UnlinkGameCenterAccount
+ * UnlinkGoogleAccount
+ * UnlinkIOSDeviceID
+ * UnlinkKongregate
+ * UnlinkNintendoSwitchDeviceId
+ * UnlinkOpenIdConnect
+ * UnlinkPSNAccount
+ * UnlinkSteamAccount
+ * UnlinkTwitch
+ * UnlinkXboxAccount
+ * UpdateAvatarUrl
 </details>
 <details>
 <summary>Characters</summary>
+_Provides operations related to managing in-game characters._
 
-_Manage player characters, including creating, updating, and deleting character data._
-* GetCharacterData
-* GetCharacterInventory
-* UpdateCharacterData
-* UpdateCharacterStatistics
-* etc.
+ * GetCharacterData
+ * GetCharacterInventory
+ * GetAllUsersCharacters
+ * GetPlayerCombinedInfo
+ * GetUserInventory
+ * GrantCharacterToUser
+ * ModifyCharacterVirtualCurrency
+ * ServerGetUserInventory
+ * UpdateCharacterData
+ * UpdateCharacterStatistics
+ * UpdatePlayerStatistics
 </details>
 <details>
 <summary>Content</summary>
+_Provides operations related to managing game content, such as title data and assets._
 
-_Manage game content, including title data, player-generated content, and game assets._
-* GetTitleData
-* GetContentDownloadUrl
-* GetContentList
-* etc.
+ * DeleteContent
+ * GetContentDownloadUrl
+ * GetContentList
+ * GetContentUploadUrl
+ * GetTitleData
+ * GetTitleInternalData
+ * GetTitleNews
+ * SetTitleData
+*  SetTitleInternalData
+*  SetTitleNews
+*  AdminDeleteMasterPlayerAccount
+*  AdminDeletePlayer
+*  AdminGetPlayedTitleList
+*  AdminGetPlayerProfile
+*  AdminGetPlayerSegments
+*  AdminGetPlayersInSegment
+*  AdminGetTitleData
+*  AdminGetTitleInternalData
+*  AdminGetUserAccountInfo
+*  AdminGetUserBans
+*  AdminResetPassword
+*  AdminSendAccountRecoveryEmail
+*  AdminUpdateBanList
+*  AdminUpdatePlayerSharedSecret
+*  UpdateStoreItems
+*  UploadContent
 </details>
 <details>
 <summary>Custom Server Management</summary>
+_Provides operations related to managing custom game servers._
 
-_Manage custom game servers hosted on external infrastructure, including creating, updating, and deleting game servers._
-* ListVirtualMachineSummaries
-* RequestGameServer
-* etc.
+ * RedeemCoupon
+ * RedeemMatchmakerTicket
+ * RefreshGameServerInstanceHeartbeat
+ * RegisterGame
+ * SetGameServer
 </details>
 <details>
 <summary>Matchmaking</summary>
+_Provides operations related to managing matchmaking and player sessions._
 
-_Create and manage matchmaking sessions for multiplayer games._
-StartGame
-* CancelAllMatchmakingTicketsForPlayer
-* etc.
+ * CancelAllMatchmakingTicketsForPlayer
+ * CancelMatchmakingTicket
+ * CreateMatchmakerTicket
+ * GetMatch
+ * GetMatchmakerGameModes
+ * GetMatchmakerStatistics
+ * GetQueueStatistics
+ * GetServerBackfillTicket
+ * JoinMatch
+ * StartGame
+ * UserInfo
 </details>
 <details>
 <summary>Play Stream</summary>
+_Provides operations related to managing Play Stream, which is a system for capturing and processing real-time player data._
 
-_Manage player engagement data, including events, analytics, and segmentation._
-* WriteEvents
-* GetSegmentation
-* etc.
+ * GetPublisherData
+ * GetPublisherInternalData
+ * GetSegments
+ * GetTitleData
+ * GetTitleInternalData
+ * GetTitleNews
+ * SetPublisherData
+ * SetPublisherInternalData
+ * SetTitleData
+ * SetTitleInternalData
+ * SetTitleNews
 </details>
 <details>
 <summary>Player Data Management</summary>
+_Provides operations related to managing player data, such as player statistics and virtual currencies._
 
-_Manage player data, including player statistics, leaderboard scores, and user-generated content._
-* GetPlayerStatistics
-* GetLeaderboardAroundPlayer
-* etc
+ * GetLeaderboard
+ * GetLeaderboardAroundPlayer
+ * GetPlayerCombinedInfo
+ * GetPlayerStatistics
+ * GetPlayerStatisticVersions
+ * GetUserData
+ * GetUserInventory
+ * GetUserPublisherData
+ * GetWindowsHelloChallenge
+ * IncrementPlayerStatisticVersion
+ * UpdatePlayerStatistics
+ * UpdateUserData
+ * UpdateUserInventoryItemCustomData
+ * UpdateUserPublisherData
 </details>
