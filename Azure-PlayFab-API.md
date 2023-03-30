@@ -1,6 +1,7 @@
 ## PlayFab Operation Groups
 <details>
 <summary>Account Management</summary>
+
 _Provides operations related to managing player accounts._
 
  * LoginWithAndroidDeviceID
@@ -23,6 +24,7 @@ _Provides operations related to managing player accounts._
 </details>
 <details>
 <summary>Authentication</summary>
+
 _Provides operations for validating authentication tokens and obtaining new ones._
 
  * GetEntityToken
@@ -71,6 +73,7 @@ _Provides operations for validating authentication tokens and obtaining new ones
 </details>
 <details>
 <summary>Characters</summary>
+
 _Provides operations related to managing in-game characters._
 
  * GetCharacterData
@@ -87,6 +90,7 @@ _Provides operations related to managing in-game characters._
 </details>
 <details>
 <summary>Content</summary>
+
 _Provides operations related to managing game content, such as title data and assets._
 
  * DeleteContent
@@ -118,6 +122,7 @@ _Provides operations related to managing game content, such as title data and as
 </details>
 <details>
 <summary>Custom Server Management</summary>
+
 _Provides operations related to managing custom game servers._
 
  * RedeemCoupon
@@ -128,6 +133,7 @@ _Provides operations related to managing custom game servers._
 </details>
 <details>
 <summary>Matchmaking</summary>
+
 _Provides operations related to managing matchmaking and player sessions._
 
  * CancelAllMatchmakingTicketsForPlayer
@@ -144,6 +150,7 @@ _Provides operations related to managing matchmaking and player sessions._
 </details>
 <details>
 <summary>Play Stream</summary>
+
 _Provides operations related to managing Play Stream, which is a system for capturing and processing real-time player data._
 
  * GetPublisherData
@@ -160,6 +167,7 @@ _Provides operations related to managing Play Stream, which is a system for capt
 </details>
 <details>
 <summary>Player Data Management</summary>
+
 _Provides operations related to managing player data, such as player statistics and virtual currencies._
 
  * GetLeaderboard
