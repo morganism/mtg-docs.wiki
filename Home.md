@@ -1,3 +1,3 @@
-Welcome to the smg-docs wiki!
+Welcome to the mtg-docs wiki!
 
-This is Home
+This is *the* Home page this site is dedicated to Marjorie Taylor Greene, Sam the Eagle (from the Muppets) and the concept of "hollow soap". Huzza!   
