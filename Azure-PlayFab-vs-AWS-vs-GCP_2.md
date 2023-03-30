@@ -47,3 +47,38 @@ Of course, you can build your whole backend with Cloud Functions (and some devel
 Azure comes with its own similar tool/ solution in [Azure Functions](https://azure.microsoft.com/en-us/services/functions/), AWS offers a service with fancier name [AWS Lambda](https://aws.amazon.com/lambda/) and GCP provides [Cloud Functions](https://cloud.google.com/functions/?utm_source=google&utm_medium=cpc&utm_campaign=emea-emea-all-en-dr-bkws-all-all-trial-e-gcp-1009139&utm_content=text-ad-none-any-DEV_c-CRE_253480695972-ADGP_Hybrid%20%7C%20AW%20SEM%20%7C%20BKWS%20\~%20EXA_M%3A1_EMEA_EN_General_Cloud%20Functions_ETL%20Warehouse-KWID_43700053286080188-kwd-289154592193-userloc_1012131&utm_term=KW_google%20cloud%20function-NET_g-PLAC_&ds_rl=1242853&ds_rl=1245734&ds_rl=1242853&ds_rl=1245734&gclid=Cj0KCQjw8rT8BRCbARIsALWiOvTUJS511959YotqTicYlrKPlBTMVjAaK_DrZLWf85Z3v8BVB75G114aAilkEALw_wcB)
 
 
+### Cloud Storage, DBs, Cache and Queues
+
+Once you have decided which compute system you are going to use, it is time to think about getting data from users, storing them and delivering data to other users.
+
+It will be hard to build Game Backend applications without persistent storage. It's almost impossible to make it respond in real time without cache and you would drown in the pool of asynchronous requests by trying to make all services communicate without proper queues.
+
+Again, I would like to concentrate more on managed services, because I think, here lies the power of the cloud that brings the biggest value to the game developers.
+
+### Cloud Storage
+
+Let's start with the most commonly used service - Storage Service.
+It could be used as media content storage and delivery; integrated repository for big data for ML and analytics; or in special cases as a backup and archiving service. And of course, there's way more you can do with it.
+
+It is hard to compare real prices as AWS and Azure provide some services for free or don't count the usage of the Cloud Storage in some services but instead you pay for inbound and outbound traffic. That's why you have to know how to set up CNDs or Cache to use it to its full potential at a minimum cost.
+
+GCP has its own Google [Cloud Storage](https://cloud.google.com/storage/?utm_source=google&utm_medium=cpc&utm_campaign=emea-emea-all-en-dr-bkws-all-all-trial-e-gcp-1009139&utm_content=text-ad-none-any-DEV_c-CRE_253515166715-ADGP_Hybrid%20%7C%20AW%20SEM%20%7C%20BKWS%20\~%20EXA_1%3A1_EMEA_EN_Storage_Storage_TOP_google%20cloud%20storage-KWID_43700053280059166-kwd-11642151515-userloc_1012131&utm_term=KW_google%20cloud%20storage-NET_g-PLAC_&ds_rl=1242853&ds_rl=1245734&ds_rl=1242853&ds_rl=1245734&gclid=Cj0KCQjw28T8BRDbARIsAEOMBcwlrC_aarETMbAa2xrBAW8usljbhAcKrrv_L--pnnMZrDU0TKYdRuYaAsBPEALw_wcB#section-2) where you can optimize the [price](https://cloud.google.com/storage/?utm_source=google&utm_medium=cpc&utm_campaign=emea-emea-all-en-dr-bkws-all-all-trial-e-gcp-1009139&utm_content=text-ad-none-any-DEV_c-CRE_253515166715-ADGP_Hybrid%20%7C%20AW%20SEM%20%7C%20BKWS%20\~%20EXA_1%3A1_EMEA_EN_Storage_Storage_TOP_google%20cloud%20storage-KWID_43700053280059166-kwd-11642151515-userloc_1012131&utm_term=KW_google%20cloud%20storage-NET_g-PLAC_&ds_rl=1242853&ds_rl=1245734&ds_rl=1242853&ds_rl=1245734&gclid=Cj0KCQjw28T8BRDbARIsAEOMBcwlrC_aarETMbAa2xrBAW8usljbhAcKrrv_L--pnnMZrDU0TKYdRuYaAsBPEALw_wcB#section-10) by applying specific rules (date, size, amount, accessibility...) for the best performance to price ratio, based on your BackEnd needs.
+
+AWS has a bit of a different approach, where it offers every type of storage (Object, File, Block Storage, Elastic Backup….) as a standalone service. See the overview [here](https://aws.amazon.com/products/storage/). And again based on the service you use you can get 12 month for free, or totally qualify for a free tier (with limits to the amount of data you can store)
+
+MS Azure has a similar approach to AWS with many of their different services. All storage services are listed [here](https://azure.microsoft.com/en-us/services/storage/).
+
+More or less all providers offer the same services but it is important to know how to use them efficiently.
+
+
+### Caching -> fast and cheap
+
+If you have to read all your data from DB every time the app requests it, you will either go bankrupt or your service will get unavailable under a heavy load.
+To prevent these issues you need a cache. And if you have a multiplayer game architecture you won't only need local cache but also a global one (server scaling + geographical nodes).
+If user data is accessed more than once per user session (not only game session), or if your service doesn't store data for more than 15 minutes (Matchmaking, Match Leaderboard...) you should consider using cache. If you use managed DB by your cloud provider you pay not only for reads and writes of data but also for the transfers. This is time and cost ineffective.
+
+AWS offers Amazon [Elastic Cache](https://aws.amazon.com/elasticache/) for this. It offers two managed services - one for [Redis](https://redis.io/) and one for [Memcached](https://memcached.org/). Google comes with the same solution for both Cache engines called [Memorystore](https://cloud.google.com/memorystore). In older versions of AppEngine you were able to use internal [Memcache ](https://cloud.google.com/appengine/docs/standard/java/memcache)for no additional price to AppEngine CPU time, but as it is so cheap and powerful, Google plans to gradually end it, and in a few years replace it with Memorystore.
+
+And finally [Azure Cache for Redis](https://azure.microsoft.com/en-us/services/cache/) is managed by Redis from Microsoft.
+
+In case you will opt for Redis solution you can use it as NoSQL key/value pair DB as it supports persistence. This is handy when you are trying to build e.g. highly responsive leaderboards which will be available during the whole life (several years) of your game.
