@@ -1,48 +1,49 @@
-# Azure PlayFab vs AWS vs GCP
 
-## A comparison of Pros & Cons, Features, Performance and Pricing structure of the Game Development solutions offered by [Azure](https://azure.microsoft.com/en-gb),  [AWS for Games](https://aws.amazon.com/gametech/) and [GCP](https://cloud.google.com/docs/games)
-
-0. Based on the [Canalys reports](https://www.canalys.com/newsroom/worldwide-cloud-infrastructure-services-Q2-2020) AWS is the biggest cloud provider with 31% of the market share, the second is MS Azure with 20% and Google comes third with 6%.
-
-1. Even though AWS has the biggest market share (AWS is also on the market the longest), both MS Azure and GCP are doing their best to catch up. This is definitely great for us as customers.
-
-2. AWS has enormous experience. They offer many robust solutions, with minimum downtime and also have a lot of experienced people (developers/ devOps/ infrastructure guys) on their team. On the other hand MS Azure comes with super easy integration of MS systems. E.g. .NET and Core .NET makes CI/CD pipelines almost seamless integration with Visual Studio and team integration via MS Office 365 and Teams.
-
-3. GCP has its own mix of tools, APIs and Cloud technologies that supports as much OpenSource as possible. It is also known for the world's best Kubernetes Engine, and integration of Google Workspace (formerly G Suite).
-
-4. This continual competition between AWS, Azure and GCP results in better prices for us as customers, improved technologies, tools and better support.
-
-5 An advantage of GCP is its own internal network between some nodes, that will give you less routing hops and can reduce response time greatly.
-
-x. In my opinion, the pricing can be compared accurately only with these services: Virtual Machines (AWS EC2, Azure Cloud Compute and GCP Compute Engine) and Storage services (AWS S3, Azure Storage, Google Cloud Storage). Once we get into Managed Services, Managed Kubernetes or Serverless, prices and what you get for them differ a lot. For example if you compare AWS Lambda and Google Cloud Function, in the same use-cases using Google Cloud comes up 4 times cheaper than AWS. On the other hand AWS offers the possibility to use more programming languages to run AWS functions. Also time, memory and CPU usage restrictions are more attractive on AWS.
-
-## Conclusion
-
-You can save money on subscriptions and some services here and there but real savings and cost effectiveness comes with a good architecture (both infrastructure and the service itself) and understanding of how tools and services work in the cloud. If you know how to use them right you will get more value for your money. I highly recommend having a look on how billing quotas and allerting works on each of the cloud platforms. (You can read more here - [GCP](https://cloud.google.com/docs/quota), [AWS](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/budgets-managing-costs.html) and [Azure](https://docs.microsoft.com/en-us/azure/cost-management-billing/manage/spending-limit)). Personally, I like the way it is done in AWS. GCP is too detailed for me (lots of clicking and scrolling) and Azure is totally confusing.
-
-You might be asking why I put some quotas interface here. The reason is that in the first months (and maybe even the first 1 or 2 years), you'll spend some time setting quotas and alerts in case something went wrong (and it definitely will) so get used to it, get comfortable with it, get the most out of it!
-
-### VMs bruteforce Compute Power
-
-Azure Virtual Machines, Google Compute Engine or AWS EC2 are just aliases for Virtual Servers that you can rent on one of these platforms. From micro servers where you can run internal VPN of your Game Studio or your intranet almost for free to super powerful CPU/GPU 90 core muscle beast. Again, it is hard to provide a general comparison of prices. There are different subscription plans (1 to 3 years).
-
-To get a rough idea you can view the pricing list for [Azure VM](https://azure.microsoft.com/en-us/pricing/details/virtual-machines/linux/), [AWS EC2](https://aws.amazon.com/ec2/pricing/?trkCampaign=acq_paid_search_brand&sc_channel=PS&sc_campaign=acquisition_EMEA&sc_publisher=Google&sc_category=Cloud%20Computing&sc_country=EMEA&sc_geo=EMEA&sc_outcome=acq&sc_detail=aws%20ec2%20pricing&sc_content=%7Bad%20group%7D&sc_matchtype=e&sc_segment=468165254361&sc_medium=ACQ-P%7CPS-GO%7CBrand%7CDesktop%7CSU%7CCloud%20Computing%7CEC2%7CEMEA%7CEN%7CSitelink%7Cxx%7CEU&s_kwcid=AL!4422!3!468165254361!e!!g!!aws%20ec2%20pricing&ef_id=Cj0KCQjwoJX8BRCZARIsAEWBFMKafdwB5uV-qpLAjTfAHZDaWhTZ6KtyJQ5qD9hACpduJ5oHOCl_hgQaAnbOEALw_wcB:G:s&s_kwcid=AL!4422!3!468165254361!e!!g!!aws%20ec2%20pricing), [GCP Compute Engine VM](https://cloud.google.com/compute/vm-instance-pricing). However, there are lots of ways to get even more for your money. You can for example use the option AWS reservations, that allows you to reserve compute power in specific regions in advance (for up to 3 years) at discounted price. [AWS Spot instances](https://aws.amazon.com/ec2/spot/?cards.sort-by=item.additionalFields.startDateTime&cards.sort-order=asc), [Azure Low priority VM](https://www.parkmycloud.com/blog/azure-low-priority-vms/), or Google provides “Preemptible” VMs. It is a VM that you share with others and in some cases, it can be stopped to allow the compute power to be used by another customer. You can save some money, but you have to know how to correctly handle these forced stops.
-
-If you have to use VM try to Dockerize your solutions inside VM to utilize maximum CPU/Memory usage. Google and AWS can monitor these values and encourage you by cost reductions if you utilize your VM for more than 70% during its run time. Both providers know these resources can be used better in managed Kubernetes or Serverless services.
-
-
-So who is the winner here? AWS leads in best availability and minimum downtime, but you will pay for it with higher prices, MS Azure is somewhere in the middle, and GCP gets points from giving you price discounts if you utilize your VM and recommending more efficient services for your use case they have on offer. As a Game Developer my preference is GCP because I do think the age of VMs in Gaming is already history.
-
-All three major cloud providers support Kubernetes. On top of that, they have their own managed version known as Kubernetes as a Service that provides a simpler way to manage, scale and monitor your Container network. They are:
-
-[GCP Kubernetes Engine](https://cloud.google.com/kubernetes-engine), Kubernetes is open source but it is developed under Google. That's why GCP runs mostly the newest and most tuned version.
-[Amazon EKS](https://aws.amazon.com/eks/?whats-new-cards.sort-by=item.additionalFields.postDateTime&whats-new-cards.sort-order=desc&eks-blogs.sort-by=item.additionalFields.createdDate&eks-blogs.sort-order=desc)
-Microsoft [AKS](https://docs.microsoft.com/en-us/azure/aks/intro-kubernetes)
-These services don't differ all that much. If you crave more detailed info there is a nice article about it [here](https://logz.io/blog/kubernetes-as-a-service-gke-aks-eks/).
-
-
-More powerful the CLI is, the easier it is for you to create and maintain your solution.
+)2_PCG-sv-SWA-sv-baFyalP-eruzA(]2 trap PCG sv SWA sv baFyalP eruzA[
 
 
 
-[Azure PlayFab vs AWS vs GCP part 2](Azure-PlayFab-vs-AWS-vs-GCP_2)
+.noitulos ruoy niatniam dna etaerc ot uoy rof si ti reisae eht ,si ILC eht lufrewop eroM
+
+
+.)/ske-ska-ekg-ecivres-a-sa-setenrebuk/golb/oi.zgol//:sptth(]ereh[ ti tuoba elcitra ecin a si ereht ofni deliated erom evarc uoy fI .hcum taht lla reffid t'nod secivres esehT
+)setenrebuk-ortni/ska/eruza/su-ne/moc.tfosorcim.scod//:sptth(]SKA[ tfosorciM
+)csed=redro-tros.sgolb-ske&etaDdetaerc.sdleiFlanoitidda.meti=yb-tros.sgolb-ske&csed=redro-tros.sdrac-wen-stahw&emiTetaDtsop.sdleiFlanoitidda.meti=yb-tros.sdrac-wen-stahw?/ske/moc.nozama.swa//:sptth(]SKE nozamA[
+.noisrev denut tsom dna tsewen eht yltsom snur PCG yhw s'tahT .elgooG rednu depoleved si ti tub ecruos nepo si setenrebuK ,)enigne-setenrebuk/moc.elgoog.duolc//:sptth(]enignE setenrebuK PCG[
+
+:era yehT .krowten reniatnoC ruoy rotinom dna elacs ,eganam ot yaw relpmis a sedivorp taht ecivreS a sa setenrebuK sa nwonk noisrev deganam nwo rieht evah yeht ,taht fo pot nO .setenrebuK troppus sredivorp duolc rojam eerht llA
+
+.yrotsih ydaerla si gnimaG ni sMV fo ega eht kniht od I esuaceb PCG si ecnereferp ym repoleveD emaG a sA .reffo no evah yeht esac esu ruoy rof secivres tneiciffe erom gnidnemmocer dna MV ruoy ezilitu uoy fi stnuocsid ecirp uoy gnivig morf stniop steg PCG dna ,elddim eht ni erehwemos si eruzA SM ,secirp rehgih htiw ti rof yap lliw uoy tub ,emitnwod muminim dna ytilibaliava tseb ni sdael SWA ?ereh renniw eht si ohw oS
+
+
+.secivres sselrevreS ro setenrebuK deganam ni retteb desu eb nac secruoser eseht wonk sredivorp htoB .emit nur sti gnirud %07 naht erom rof MV ruoy ezilitu uoy fi snoitcuder tsoc yb uoy egaruocne dna seulav eseht rotinom nac SWA dna elgooG .egasu yromeM/UPC mumixam ezilitu ot MV edisni snoitulos ruoy ezirekcoD ot yrt MV esu ot evah uoy fI
+
+.spots decrof eseht eldnah yltcerroc ot woh wonk ot evah uoy tub ,yenom emos evas nac uoY .remotsuc rehtona yb desu eb ot rewop etupmoc eht wolla ot deppots eb nac ti ,sesac emos ni dna srehto htiw erahs uoy taht MV a si tI .sMV ”elbitpmeerP“ sedivorp elgooG ro ,)/smv-ytiroirp-wol-eruza/golb/moc.duolcymkrap.www//:sptth(]MV ytiroirp woL eruzA[ ,)csa=redro-tros.sdrac&emiTetaDtrats.sdleiFlanoitidda.meti=yb-tros.sdrac?/tops/2ce/moc.nozama.swa//:sptth(]secnatsni topS SWA[ .ecirp detnuocsid ta )sraey 3 ot pu rof( ecnavda ni snoiger cificeps ni rewop etupmoc evreser ot uoy swolla taht ,snoitavreser SWA noitpo eht esu elpmaxe rof nac uoY .yenom ruoy rof erom neve teg ot syaw fo stol era ereht ,revewoH .)gnicirp-ecnatsni-mv/etupmoc/moc.elgoog.duolc//:sptth(]MV enignE etupmoC PCG[ ,)gnicirp02%2ce02%swa!!g!!e!163452561864!3!2244!LA=dicwk_s&s:G:Bcw_wLAEObnAaQgh_lCOHo5JudpCAh9Dq5QJytK6ZThWaDZHAfTjALpq-Vu5BwdfaKMFBWEAsIRAZCRB8XJowjQCK0jC=di_fe&gnicirp02%2ce02%swa!!g!!e!163452561864!3!2244!LA=dicwk_s&UEC7%xxC7%kniletiSC7%NEC7%AEMEC7%2CEC7%gnitupmoC02%duolCC7%USC7%potkseDC7%dnarBC7%OG-SPC7%P-QCA=muidem_cs&163452561864=tnemges_cs&e=epythctam_cs&D7%puorg02%daB7%=tnetnoc_cs&gnicirp02%2ce02%swa=liated_cs&qca=emoctuo_cs&AEME=oeg_cs&AEME=yrtnuoc_cs&gnitupmoC02%duolC=yrogetac_cs&elgooG=rehsilbup_cs&AEME_noitisiuqca=ngiapmac_cs&SP=lennahc_cs&dnarb_hcraes_diap_qca=ngiapmaCkrt?/gnicirp/2ce/moc.nozama.swa//:sptth(]2CE SWA[ ,)/xunil/senihcam-lautriv/sliated/gnicirp/su-ne/moc.tfosorcim.eruza//:sptth(]MV eruzA[ rof tsil gnicirp eht weiv nac uoy aedi hguor a teg oT
+
+.)sraey 3 ot 1( snalp noitpircsbus tnereffid era erehT .secirp fo nosirapmoc lareneg a edivorp ot drah si ti ,niagA .tsaeb elcsum eroc 09 UPG/UPC lufrewop repus ot eerf rof tsomla tenartni ruoy ro oidutS emaG ruoy fo NPV lanretni nur nac uoy erehw srevres orcim morF .smroftalp eseht fo eno no tner nac uoy taht srevreS lautriV rof sesaila tsuj era 2CE SWA ro enignE etupmoC elgooG ,senihcaM lautriV eruzA
+
+rewoP etupmoC ecrofeturb sMV ###
+
+!ti fo tuo tsom eht teg ,ti htiw elbatrofmoc teg ,ti ot desu teg os )lliw yletinifed ti dna( gnorw tnew gnihtemos esac ni strela dna satouq gnittes emit emos dneps ll'uoy ,)sraey 2 ro 1 tsrif eht neve ebyam dna( shtnom tsrif eht ni taht si nosaer ehT .ereh ecafretni satouq emos tup I yhw gniksa eb thgim uoY
+
+.gnisufnoc yllatot si eruzA dna )gnillorcs dna gnikcilc fo stol( em rof deliated oot si PCG .SWA ni enod si ti yaw eht ekil I ,yllanosreP .))timil-gnidneps/eganam/gnillib-tnemeganam-tsoc/eruza/su-ne/moc.tfosorcim.scod//:sptth(]eruzA[ dna )lmth.stsoc-gniganam-stegdub/2vtuoba/tsetal/gnillibtnuoccaswa/moc.nozama.swa.scod//:sptth(]SWA[ ,)atouq/scod/moc.elgoog.duolc//:sptth(]PCG[ - ereh erom daer nac uoY( .smroftalp duolc eht fo hcae no skrow gnitrella dna satouq gnillib woh no kool a gnivah dnemmocer ylhgih I .yenom ruoy rof eulav erom teg lliw uoy thgir meht esu ot woh wonk uoy fI .duolc eht ni krow secivres dna sloot woh fo gnidnatsrednu dna )flesti ecivres eht dna erutcurtsarfni htob( erutcetihcra doog a htiw semoc ssenevitceffe tsoc dna sgnivas laer tub ereht dna ereh secivres emos dna snoitpircsbus no yenom evas nac uoY
+
+noisulcnoC ##
+
+.SWA no evitcartta erom era snoitcirtser egasu UPC dna yromem ,emit oslA .snoitcnuf SWA nur ot segaugnal gnimmargorp erom esu ot ytilibissop eht sreffo SWA dnah rehto eht nO .SWA naht repaehc semit 4 pu semoc duolC elgooG gnisu sesac-esu emas eht ni ,noitcnuF duolC elgooG dna adbmaL SWA erapmoc uoy fi elpmaxe roF .tol a reffid meht rof teg uoy tahw dna secirp ,sselrevreS ro setenrebuK deganaM ,secivreS deganaM otni teg ew ecnO .)egarotS duolC elgooG ,egarotS eruzA ,3S SWA( secivres egarotS dna )enignE etupmoC PCG dna etupmoC duolC eruzA ,2CE SWA( senihcaM lautriV :secivres eseht htiw ylno yletarucca derapmoc eb nac gnicirp eht ,noinipo ym nI .x
+
+.yltaerg emit esnopser ecuder nac dna spoh gnituor ssel uoy evig lliw taht ,sedon emos neewteb krowten lanretni nwo sti si PCG fo egatnavda nA 5
+
+.troppus retteb dna sloot ,seigolonhcet devorpmi ,sremotsuc sa su rof secirp retteb ni stluser PCG dna eruzA ,SWA neewteb noititepmoc launitnoc sihT .4
+
+.)etiuS G ylremrof( ecapskroW elgooG fo noitargetni dna ,enignE setenrebuK tseb s'dlrow eht rof nwonk osla si tI .elbissop sa ecruoSnepO hcum sa stroppus taht seigolonhcet duolC dna sIPA ,sloot fo xim nwo sti sah PCG .3
+
+.smaeT dna 563 eciffO SM aiv noitargetni maet dna oidutS lausiV htiw noitargetni sselmaes tsomla senilepip DC/IC sekam TEN. eroC dna TEN. .g.E .smetsys SM fo noitargetni ysae repus htiw semoc eruzA SM dnah rehto eht nO .maet rieht no )syug erutcurtsarfni /spOved /srepoleved( elpoep decneirepxe fo tol a evah osla dna emitnwod muminim htiw ,snoitulos tsubor ynam reffo yehT .ecneirepxe suomrone sah SWA .2
+
+.sremotsuc sa su rof taerg yletinifed si sihT .pu hctac ot tseb rieht gniod era PCG dna eruzA SM htob ,)tsegnol eht tekram eht no osla si SWA( erahs tekram tseggib eht sah SWA hguoht nevE .1
+
+.%6 htiw driht semoc elgooG dna %02 htiw eruzA SM si dnoces eht ,erahs tekram eht fo %13 htiw redivorp duolc tseggib eht si SWA )0202-2Q-secivres-erutcurtsarfni-duolc-ediwdlrow/moorswen/moc.sylanac.www//:sptth(]stroper sylanaC[ eht no desaB .0
+
+)semag/scod/moc.elgoog.duolc//:sptth(]PCG[ dna )/hcetemag/moc.nozama.swa//:sptth(]semaG rof SWA[  ,)bg-ne/moc.tfosorcim.eruza//:sptth(]eruzA[ yb dereffo snoitulos tnempoleveD emaG eht fo erutcurts gnicirP dna ecnamrofreP ,serutaeF ,snoC & sorP fo nosirapmoc A ##
+
+PCG sv SWA sv baFyalP eruzA #
